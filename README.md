@@ -1,5 +1,13 @@
 ## Hi there 👋
+# Hi, I'm Tanishq 👋
 
+🚀 Learning to code | Exploring Git, Linux & Web Dev
+
+🌱 Currently learning: Git, GitHub, Linux basics
+
+📫 Reach me: tanishabuj@gmail.com
+
+🔗 [Instagram](https://www.instagram.com/wzz._.tanishq)
 <!--
 **tanishq-zz/tanishq-zz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
