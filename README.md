@@ -1,24 +1,23 @@
-## Hi there 👋
 # Hi, I'm Tanishq 👋
 
-🚀 Learning to code | Exploring Git, Linux & Web Dev
+🌱 Just getting started with code — learning Git, Linux, and Python one project at a time
 
-🌱 Currently learning: Git, GitHub, Linux basics
+🔧 Currently exploring: Git & GitHub basics, Python scripting, and building small web apps
 
-📫 Reach me: tanishabuj@gmail.com
+## 🌤️ Featured Project
 
-🔗 [Instagram](https://www.instagram.com/wzz._.tanishq)
-<!--
-**tanishq-zz/tanishq-zz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**[Skyline Weather](https://tanishq-zz.github.io/my-first-project/)** — A vibrant, animated weather app with live conditions, 5-day forecast, hourly outlook, and sunrise/sunset tracking for any city.
+[View Code →](https://github.com/tanishq-zz/my-first-project)
 
-Here are some ideas to get you started:
+## 🛠️ Other Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎮 [Rock, Paper, Scissors](https://github.com/tanishq-zz/my-first-project/blob/main/rps.py) — a simple terminal game in Python
+- 🔐 [Password Generator](https://github.com/tanishq-zz/my-first-project/blob/main/password_generator.py) — generates secure random passwords
+
+## 📫 Reach me
+
+- 📸 Instagram: [@wzz._.tanishq](https://www.instagram.com/wzz._.tanishq)
+- 📧 Email: tanishabuj@gmail.com
+
+---
+⭐ Thanks for stopping by my profile!
